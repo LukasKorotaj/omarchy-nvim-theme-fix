@@ -19,7 +19,7 @@ Put `themes.lua` somewhere where lazy.nvim can reach it.
 Put `watcher.lua` somewhere lazy.nvim cannot reach.
 
 ## Omarchy-theme-set-neovim
-Put this file inside the `bin` directory of Omarchy. By default it is `~/.local/share/omarchy/bin/`. Check the directories inside the file to check if it matches your setup.
+Put `omarchy-theme-set-neovim` inside the `bin` directory of Omarchy. By default it is `~/.local/share/omarchy/bin/`. Check the directories inside the file to check if it matches your setup.
 
 Don't forget to make it executable with `chmod +x omarchy-theme-set-neovim`.
 
@@ -33,7 +33,7 @@ Replace `neovim.lua` inside each theme directory in `~/.local/share/omarchy/them
 This section explains how the switching works.
 
 ## Themes.lua
-Installs and loads every theme specified. This is to avoid lazy.nvim opening and installing the theme all the time. All of the themes together take very little time to load so this doesn't impact performance. The theme only gets applied if its name matches that of the first line of `theme.txt`. The background gets decided based on the second line in the file (dark/light). If you want to change some setting withing `config = function ()` it is possible to overwrite it in the themes table, just make sure it includes the logic inside of the default `config = function()`.
+Installs and loads every theme specified. This is to avoid lazy.nvim opening and installing the theme all the time. All of the themes together take very little time to load so this doesn't impact performance. The theme only gets applied if its name matches that of the first line of `theme.txt`. The background gets decided based on the second line in the file (dark/light). If you want to change some setting within `config = function ()` it is possible to overwrite it in the themes table, just make sure it includes the logic inside of the default `config = function()`.
 
 ## Watcher.lua
 The file responsible for the dynamic part. Watches the `theme.txt` file for changes. **Doesn't work with symlinks**. The file has to be hard copied for the change to work. Since you are on Omarchy the system file watching part should work.
